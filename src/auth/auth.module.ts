@@ -10,5 +10,5 @@ import { PrismaModule } from 'src/prisma/prisma.module';
   providers: [AuthService],
 })
 export class AuthModule {
-  constructor(private authService: AuthService) { }
+  constructor(private authService: AuthService) {}
 }
